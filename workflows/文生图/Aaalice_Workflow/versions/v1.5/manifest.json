@@ -18,7 +18,7 @@
       "registry_id": null,
       "name": "ComfyUI-Aaalice-Nodes",
       "version": null,
-      "commit": "2bd1a7c8445a191002d2935ea7f8d36f9da174a9",
+      "commit": "8a17c74accdda3e1c71b09a78145dd05d930daea",
       "required": true,
       "manual": true,
       "source_url": "https://github.com/Aaalice233/ComfyUI-Aaalice-Nodes"
@@ -36,7 +36,7 @@
       "registry_id": null,
       "name": "ComfyUI-Autocomplete-Aaalice",
       "version": null,
-      "commit": "c5c6c1ea00f6d30029f6fed822c7904c071d5686",
+      "commit": "0937b15df5b26c375770f9c596e4da5f02fa5ec7",
       "required": true,
       "manual": true,
       "source_url": "https://github.com/Aaalice233/ComfyUI-Autocomplete-Aaalice"

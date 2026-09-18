@@ -6,6 +6,7 @@
 
 | 版本 | 更新日期 | 工作流文件 | 完整安装包 |
 | --- | --- | --- | --- |
+| v1.7 | 2026-09-18 | [workflow.json](versions/v1.7/workflow.json) | [ZIP](https://github.com/Aaalice233/Aaalice-Workflows/releases/download/aaalice-workflow-1gu7uek-v1.7/Aaalice_Workflow-v1.7.zip) |
 | v1.6 | 2026-09-14 | [workflow.json](versions/v1.6/workflow.json) | [ZIP](https://github.com/Aaalice233/Aaalice-Workflows/releases/download/aaalice-workflow-1gu7uek-v1.6/Aaalice_Workflow-v1.6.zip) |
 | v1.5 | 2026-08-21 | [workflow.json](versions/v1.5/workflow.json) | [ZIP](https://github.com/Aaalice233/Aaalice-Workflows/releases/download/aaalice-workflow-1gu7uek-v1.5/Aaalice_Workflow-v1.5.zip) |
 | v1.4 | 2026-08-19 | [workflow.json](versions/v1.4/workflow.json) | [ZIP](https://github.com/Aaalice233/Aaalice-Workflows/releases/download/aaalice-workflow-1gu7uek-v1.4/Aaalice_Workflow-v1.4.zip) |
